@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this text, please cite it as below, and cite the original book as well."
+title: "The Raccolta (Burns & Oates, 1910): 73 prayers transcribed from the scan, with an OCR draft of the whole book"
+type: dataset
+authors:
+  - family-names: McAlorum
+    given-names: Andrew
+    orcid: "https://orcid.org/0009-0001-0877-2043"
+license: CC0-1.0
+repository-code: "https://github.com/ajmc/raccolta-1910"
+url: "https://wayofsaints.com"
+keywords:
+  - Catholic
+  - transcription
+  - OCR
+  - public domain
+  - digital humanities
