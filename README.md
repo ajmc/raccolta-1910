@@ -1,5 +1,7 @@
 # The Raccolta (1910): 73 prayers transcribed from the scan
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24762073.svg)](https://doi.org/10.5281/zenodo.24762073)
+
 73 of the best-known prayers of *The Raccolta, or Collection of Indulgenced Prayers and Good Works*, the Church's official collection of indulgenced prayers, in the authorized English translation by Ambrose St John. A rough, unchecked OCR draft of all 446 entries is included as material for proofreading.
 
 Prepared by Andrew McAlorum ([ORCID 0009-0001-0877-2043](https://orcid.org/0009-0001-0877-2043)) for [Way of Saints](https://wayofsaints.com).
@@ -62,7 +64,7 @@ page and its limits are known. It is released under CC0, so anyone may use it fo
 
 ## How to cite
 
-Use "Cite this repository" on GitHub, or the DOI on the release's Zenodo page. Please cite the original book as
+Use "Cite this repository" on GitHub, or the DOI [10.5281/zenodo.24762073](https://doi.org/10.5281/zenodo.24762073), which always leads to the latest version (this first release, v0.1, is [10.5281/zenodo.24762074](https://doi.org/10.5281/zenodo.24762074)). Please cite the original book as
 well, as given under Source.
 
 ## Corrections
